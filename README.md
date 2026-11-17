@@ -18,6 +18,8 @@ The feedback I keep hearing from teammates and tech leads is about product think
 
 **Currently looking for a backend role.**
 
+I also build websites, Telegram bots and automation for small businesses - see [igorxmel.github.io/business](https://igorxmel.github.io/business/) (in Russian).
+
 </div>
 
 ## Experience
@@ -47,7 +49,15 @@ The feedback I keep hearing from teammates and tech leads is about product think
 
 ## Projects
 
-**[JavaLibrary](https://github.com/igorxmel/JavaLibrary)** - a Java Spring-based library project with a fully automated and well-tested setup and deployment process.
+**[ZapretXmel](https://github.com/igorxmel/ZapretXmel)** - a Windows GUI for the zapret utility, built with Python and PyQt6. It installs and updates its components, picks a configuration by measured trial and shows at which layer a connection breaks.
+
+**[XmelTunnel](https://github.com/igorxmel/XmelTunnel)** - a split tunnelling app for Windows: each program, folder or site gets its own path - through a VPN, through your own server over SSH, or direct. If the tunnel drops, traffic never quietly goes direct.
+
+**[agent-offload](https://github.com/igorxmel/agent-offload)** - a command-line tool that lets an AI agent hand bulk coding work to OpenCode's free models. The main agent, Claude, Codex or any other, sets the task and gets back a short verdict, so expensive tokens go to decisions rather than typing.
+
+**[xmel-mods](https://github.com/igorxmel/xmel-mods)** - three mods for Claude Code: 5-hour and weekly limits, per-session rule sets and a secret guard that hides keys from the model and won't let you commit .env.
+
+Earlier: **[JavaLibrary](https://github.com/igorxmel/JavaLibrary)** - a library on three Spring services with PostgreSQL and JWT sign-in. Starts with one Docker Compose command.
 
 <!-- Сюда добавишь hh-analyst-checkup, если репозиторий когда-нибудь откроют -->
 
