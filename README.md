@@ -59,7 +59,7 @@ I also build websites, Telegram bots and automation for small businesses - see [
 
 Earlier: **[JavaLibrary](https://github.com/igorxmel/JavaLibrary)** - a library on three Spring services with PostgreSQL and JWT sign-in. Starts with one Docker Compose command.
 
-<!-- Сюда добавишь hh-analyst-checkup, если репозиторий когда-нибудь откроют -->
+<!-- hh-analyst-checkup, если репозиторий когда-нибудь откроют -->
 
 ## Hackathons
 
