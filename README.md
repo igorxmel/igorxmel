@@ -45,7 +45,12 @@ I also build websites, Telegram bots and automation for small businesses - see [
 ![Linux](https://img.shields.io/badge/Linux-30363d?style=flat-square&logo=linux&logoColor=white)
 
 **AI**  
-Claude, Codex, Antigravity, OpenCode, OmniRoute, and other AI tools. Integrating AI features into products.
+![Claude](https://img.shields.io/badge/Claude-30363d?style=flat-square&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-30363d?style=flat-square&logo=openai&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-30363d?style=flat-square&logo=google&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-30363d?style=flat-square&logo=opencode&logoColor=white)
+![OmniRoute](https://img.shields.io/badge/OmniRoute-30363d?style=flat-square)  
+I also use other AI tools and integrate AI features into products.
 
 ## Projects
 

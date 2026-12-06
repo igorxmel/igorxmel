@@ -45,7 +45,12 @@
 ![Linux](https://img.shields.io/badge/Linux-30363d?style=flat-square&logo=linux&logoColor=white)
 
 **AI**  
-Claude, Codex, Antigravity, OpenCode, OmniRoute и другие ИИ-инструменты. Интеграция ИИ-функций в продукты.
+![Claude](https://img.shields.io/badge/Claude-30363d?style=flat-square&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-30363d?style=flat-square&logo=openai&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-30363d?style=flat-square&logo=google&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-30363d?style=flat-square&logo=opencode&logoColor=white)
+![OmniRoute](https://img.shields.io/badge/OmniRoute-30363d?style=flat-square)  
+Работаю и с другими ИИ-инструментами, интегрирую ИИ-функции в продукты.
 
 ## Проекты
 
